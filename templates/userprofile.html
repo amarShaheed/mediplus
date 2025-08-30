@@ -1,0 +1,45 @@
+{% load static %}
+{% block content %}
+{% include "header.html" %}
+<head>
+    <link rel="stylesheet" href="{% static 'css/userprofile.css' %}">
+</head>
+<body>
+
+<div class="container d-flex justify-content-center mt-5">
+
+	<div class="card">
+		
+		<div class="top-container">
+			
+			<img src="../media/{{res.userphoto}}" class="img-fluid profile-image" width="70">
+			
+			<div class="ml-3">
+				<h5 class="name"></h5>
+				<p class="mail"></p>
+			</div>
+		</div>
+
+
+		
+
+		
+
+		<div class="recent-border mt-4">
+			<span class="recent-orders">{{res.username}}</span>
+		</div>
+		<div class="wishlist-border pt-2">
+			<span class="wishlist">{{res.useremail}}</span>
+		</div>
+		<div class="fashion-studio-border pt-2">
+			<span class="fashion-studio">{{res.userphone}}</span>
+		</div>
+		
+	</div>
+	
+</div>
+</body>
+		
+
+{% include "footer.html" %}
+{% endblock %}
